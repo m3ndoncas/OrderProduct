@@ -63,8 +63,4 @@ O sistema permite:
 
 Este projeto faz parte de estudos pessoais com foco em evolução na linguagem C# e domínio de boas práticas de desenvolvimento orientado a objetos.
 
----
 
-## ✍️ Autor
-
-Projeto desenvolvido para fins de aprendizado 🚀
